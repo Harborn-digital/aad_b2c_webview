@@ -15,14 +15,14 @@ dependencies:
   webview_flutter_wkwebview: ^3.18.4
   webview_flutter_platform_interface: ^2.10.0
 
-  get_it: ^7.7.0
+  get_it: ^9.2.0
   pkce: ^1.1.0+1
   http: ^1.2.2
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^2.0.0
+  flutter_lints: ^6.0.0
   mocktail: ^1.0.4
 
 # For information on the generic Dart part of this file, see the
